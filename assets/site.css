@@ -136,3 +136,14 @@ figcaption b{display:block;font:400 18px var(--head);text-transform:uppercase;le
 .brans b a,.ders b a{text-decoration:none}
 .brans b a:hover,.ders b a:hover{color:var(--acc)}
 .brans b a::after,.ders b a::after{content:" →";font-family:var(--body);font-size:.7em;color:var(--acc)}
+/* Mobil: menü ve dokunma alanları */
+.foot-links a,.kirinti a,.link{display:inline-block;padding:10px 0}
+details{padding:8px 0}
+summary{padding:10px 0}
+@media(max-width:760px){
+.nav{flex-wrap:wrap;row-gap:2px;padding-bottom:4px}
+.links{display:flex;order:3;width:calc(100% + 44px);margin:0 -22px;padding:0 22px;gap:20px;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch;border-top:1px solid var(--line)}
+.links::-webkit-scrollbar{display:none}
+.links a{white-space:nowrap;padding:12px 0;font-size:15px}
+}
+@media(max-width:760px){.yan figure:last-child:nth-child(odd){grid-column:1/-1}.yan figure:last-child:nth-child(odd) img{aspect-ratio:16/10}}
