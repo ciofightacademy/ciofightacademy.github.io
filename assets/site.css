@@ -166,3 +166,9 @@ summary{padding:10px 0}
 .usta li::before{content:"";position:absolute;left:0;top:.55em;width:7px;height:7px;background:#c8171d}
 @media(max-width:1000px){.usta-g{grid-template-columns:1fr}}
 @media(max-width:760px){.kamp-metin{grid-template-columns:1fr;gap:12px}.usta{grid-template-columns:1fr;gap:0}.usta img{aspect-ratio:4/5;height:auto}.usta>div{padding:20px}}
+
+.kadin-sec{background:#fff}
+.kadin-sec .kunye b{color:var(--acc)}
+.kadin-sec .acts{justify-content:flex-start;margin-top:22px}
+.kadin-sec .hoca img{aspect-ratio:auto;object-position:center;border-bottom-color:#14306b}
+.yan img[src*=gulsen]{aspect-ratio:auto}
